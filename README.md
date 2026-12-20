@@ -58,7 +58,7 @@ flowchart TD
 
 El video demostrativo presenta la interacción entre el usuario, el chatbot y el centro de contacto.
 
-Próximamente: enlace al video completo.
+🎬 [Ver demostración completa de Conecta Company en YouTube](https://youtu.be/ISK3figXc40)
 
 ## Competencias desarrolladas
 
