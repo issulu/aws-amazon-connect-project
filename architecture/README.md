@@ -1,8 +1,6 @@
-# Arquitectura de la solución
+# Arquitectura técnica — Conecta Company
 
-## Conecta Company — Amazon Connect
-
-La solución implementa un centro de contacto en la nube con inteligencia artificial conversacional y derivación a agentes humanos.
+Este documento presenta la arquitectura conceptual del sistema de atención al cliente implementado con servicios de AWS.
 
 ## Diagrama de arquitectura
 
@@ -18,26 +16,14 @@ flowchart TD
     G --> H[Agente humano - CCP]
 ```
 
-## Componentes de la solución
+## Funcionamiento técnico
 
-- **Amazon S3:** alojamiento del sitio web.
-- **Amazon Connect:** gestión del centro de contacto.
-- **Amazon Lex V2:** reconocimiento de intenciones y procesamiento del lenguaje natural en español latinoamericano.
-- **Contact Flow:** gestión de la lógica conversacional, enrutamiento y manejo de errores.
-- **Contact Control Panel (CCP):** atención mediante agentes humanos.
+1. Amazon S3 aloja el sitio web utilizado para acceder al chat.
+2. El usuario inicia la conversación desde el widget de Amazon Connect.
+3. El Contact Flow administra la interacción y consulta Amazon Lex V2 para identificar las intenciones.
+4. Según la solicitud, el flujo presenta una respuesta automatizada o deriva el contacto a una cola de atención.
+5. Un agente humano puede atender la conversación mediante el Contact Control Panel (CCP).
 
-## Flujo de funcionamiento
+## Alcance de la documentación
 
-1. El usuario accede al sitio web.
-2. Inicia una conversación mediante el widget de chat.
-3. Amazon Connect procesa el contacto.
-4. Amazon Lex V2 identifica la intención del usuario.
-5. El flujo proporciona una respuesta automatizada o deriva la conversación a un agente humano.
-
-## Seguridad y privacidad
-
-Esta documentación presenta una arquitectura conceptual. No incluye credenciales, identificadores de recursos, ARN ni configuraciones sensibles.
-
-## Autora
-
-Aissa Galante
+Este diagrama es conceptual y no incluye credenciales, identificadores de recursos ni configuraciones privadas del entorno AWS.
