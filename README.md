@@ -79,7 +79,11 @@ La documentación presenta una descripción general de la solución. No se inclu
 
 ## Agradecimientos
 
-A Amazon Connect Developer Academy, Campinho Digital y Potrero Digital por la oportunidad de formación y aprendizaje.
+A Amazon Web Services (AWS), Potrero Digital, Campinho Digital e In2clouds, por hacer posible esta experiencia de formación y crecimiento profesional.
+
+Un especial agradecimiento a Michael Sancivier, Armstrong Carvajal y Jorge Valdés, por compartir sus conocimientos, su acompañamiento y su apoyo durante este recorrido.
+
+A todos los compañeros de Amazon Connect Developer Academy, por el aprendizaje compartido.
 
 ## Autora
 
