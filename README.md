@@ -91,6 +91,23 @@ A todos los compañeros de Amazon Connect Developer Academy, por el aprendizaje 
 
 Amazon Connect Developer
 
+## 🏅 Insignias obtenidas | AWS Amazon Connect
+
+<p align="center">
+  <strong>Amazon Connect Developer</strong>
+</p>
+
+<p align="center">
+  <img src="badges/aws-knowledge-amazon-connect-developer-training-bad.png" width="200" alt="Amazon Connect Developer">
+</p>
+
+<p align="center">
+  <img src="badges/aws-knowledge-amazon-connect-fundamentals-training-.png" width="130" alt="Amazon Connect Fundamentals">
+  <img src="badges/aws-knowledge-amazon-connect-reporting-analytics-tr.png" width="130" alt="Amazon Connect Reporting and Analytics">
+  <img src="badges/aws-knowledge-amazon-connect-ai-fundamentals-traini.png" width="130" alt="Amazon Connect AI Fundamentals">
+  <img src="badges/aws-knowledge-amazon-connect-communications-special.png" width="130" alt="Amazon Connect Communications Specialist">
+</p>
+
 - [GitHub](https://github.com/issulu)
 - [LinkedIn](https://www.linkedin.com/in/aissa-galante)
 
