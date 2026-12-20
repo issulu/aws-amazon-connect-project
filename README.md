@@ -1,2 +1,95 @@
-# aws-amazon-connect-project
-Proyecto de atención al cliente en la nube con Amazon Connect, Amazon Lex V2 y Amazon S3. Automatización conversacional y derivación a agentes humanos.
+# Amazon Connect | Cloud Contact Center
+
+### Proyecto final — Amazon Connect Developer Academy
+
+**Desarrollado por Aissa Galante**
+
+## Sobre el proyecto
+
+Conecta Company es una solución de atención al cliente en la nube, desarrollada como proyecto final de Amazon Connect Developer Academy.
+
+El proyecto integra servicios de AWS para automatizar conversaciones, identificar las necesidades de los usuarios y facilitar la derivación a agentes humanos.
+
+## Objetivos
+
+- Automatizar la atención al cliente.
+- Mejorar la experiencia del usuario.
+- Implementar inteligencia artificial conversacional.
+- Diseñar flujos de contacto dinámicos.
+- Facilitar la comunicación entre clientes y agentes.
+
+## Arquitectura de la solución
+
+```mermaid
+flowchart TD
+    A[Usuario] --> B[Sitio web - Amazon S3]
+    B --> C[Amazon Connect - Web Chat]
+    C --> D[Contact Flow]
+    D <--> E[Amazon Lex V2]
+    D --> F[Respuesta automatizada]
+    D --> G[Cola de atención]
+    G --> H[Agente humano - CCP]
+```
+
+## Tecnologías utilizadas
+
+| Servicio | Funcionalidad |
+|---|---|
+| Amazon Connect | Centro de contacto en la nube |
+| Amazon Lex V2 | Inteligencia artificial conversacional |
+| Amazon S3 | Alojamiento del sitio web |
+| Contact Flows | Diseño y gestión de flujos de atención |
+| Contact Control Panel | Interacción con agentes humanos |
+| HTML y CSS | Interfaz web |
+
+## Funcionalidades
+
+- Consultas sobre cursos y capacitaciones.
+- Información sobre inscripciones.
+- Duración y contenido de los cursos.
+- Certificados de finalización.
+- Soporte técnico.
+- Información financiera.
+- Contacto con el equipo comercial.
+- Transferencia a agentes humanos.
+- Manejo de errores y tiempos de espera.
+
+## Demostración del proyecto
+
+El video demostrativo presenta la interacción entre el usuario, el chatbot y el centro de contacto.
+
+Próximamente: enlace al video completo.
+
+## Competencias desarrolladas
+
+- Cloud Computing.
+- Diseño de arquitecturas en AWS.
+- Inteligencia artificial conversacional.
+- Procesamiento de lenguaje natural.
+- Automatización de procesos.
+- Configuración de flujos de contacto.
+- Resolución de problemas técnicos.
+- Integración de servicios cloud.
+
+## Seguridad y privacidad
+
+Este repositorio tiene fines educativos y de portfolio profesional.
+
+La documentación presenta una descripción general de la solución. No se incluyen credenciales, identificadores privados, configuraciones sensibles ni información confidencial del entorno AWS.
+
+## Agradecimientos
+
+A Amazon Connect Developer Academy, Campinho Digital y Potrero Digital por la oportunidad de formación y aprendizaje.
+
+## Autora
+
+**Aissa Galante**
+
+Amazon Connect Developer
+
+- [GitHub](https://github.com/issulu)
+- [LinkedIn](https://www.linkedin.com/in/aissa-galante)
+
+---
+
+*Conectemos · Compartamos · Sigamos aprendiendo*
